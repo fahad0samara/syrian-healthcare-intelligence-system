@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #f8fafc;
+  --paper-bg: #ffffff;
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+  --border-light: #e2e8f0;
+  --border-medium: #cbd5e1;
+  --border-dark: #475569;
+  --accent-red: #b91c1c;
+  --accent-blue: #1d4ed8;
+  --accent-green: #15803d;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--ink-primary);
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", "Almarai", "Amiri", "Times New Roman", serif;
+  line-height: 1.85;
+  font-size: 14.5px;
+}
+
+/* Institutional Report Container */
+.paper {
+  background: var(--paper-bg);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 10px 30px -5px rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--border-light);
+  position: relative;
+}
+
+/* Academic & Humanitarian Section Headings */
+.report h1 {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+  color: var(--ink-primary);
+  font-weight: 700;
+}
+
+.report h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  border-bottom: 2px solid var(--ink-primary);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+  margin-top: 2.5rem;
+  line-height: 1.5;
+}
+
+.report h3 {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--ink-primary);
+  margin-top: 1rem;
+}
+
+.report p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--ink-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.report p code {
+  font-family: "SF Mono", "Cascadia Code", "Consolas", monospace;
+  font-size: 12px;
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--accent-red);
+  border: 1px solid var(--border-light);
+}
+
+.report strong {
+  color: var(--ink-primary);
+  font-weight: 700;
+}
+
+/* High-Precision Tables (WHO / ReliefWeb style) */
+.report table {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: 12.5px;
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--border-medium);
+}
+
+.report thead th {
+  border-top: 2px solid var(--ink-primary);
+  border-bottom: 2px solid var(--ink-primary);
+  text-align: right;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  background: #f8fafc;
+}
+
+.report tbody td {
+  border-bottom: 1px solid var(--border-light);
+  padding: 8px 10px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  vertical-align: middle;
+}
+
+.report tbody tr:last-child td {
+  border-bottom: 2px solid var(--ink-primary);
+}
+
+.report tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.report tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.report tbody tr:nth-child(even):hover {
+  background: #f1f5f9;
+}
+
+.report figcaption {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-top: 0.4rem;
+  font-style: italic;
+  text-align: right;
+}
+
+.report figcaption strong {
+  font-style: normal;
+  color: var(--ink-primary);
+}
+
+/* Lists */
+.report ul, .report ol {
+  padding-right: 1.5rem;
+}
+
+.report ul li, .report ol li {
+  margin-bottom: 0.5rem;
+  color: var(--ink-secondary);
+}
+
+/* Links */
+.report a {
+  color: var(--accent-red);
+  text-decoration: underline;
+  text-decoration-color: var(--border-medium);
+  text-underline-offset: 3px;
+}
+
+.report a:hover {
+  color: #7f1d1d;
+  text-decoration-color: #7f1d1d;
+}
+
+/* Sticky Navigation Bar */
+.site-nav {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", "Almarai", sans-serif;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border-medium);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.site-nav a {
+  font-size: 13px;
+  color: var(--ink-muted);
+  border-bottom: 2px solid transparent;
+  padding-bottom: 4px;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+
+.site-nav a:hover {
+  color: var(--ink-primary);
+  border-bottom-color: var(--border-medium);
+}
+
+.site-nav a.active {
+  color: var(--ink-primary);
+  font-weight: 700;
+  border-bottom-color: var(--accent-red);
+}
+
+.site-nav .brand {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+/* Leaflet Override */
+.leaflet-container {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: 13px;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.15);
+  border: 1px solid var(--border-light);
+}
+
+.leaflet-popup-content {
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: 12.5px;
+  line-height: 1.65;
+  min-width: 230px;
+}
+
+/* Print Rules - Clean Document */
+@media print {
+  body {
+    background: #ffffff !important;
+    font-size: 11pt;
+  }
+  .paper {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .report table {
+    font-size: 9.5pt;
+  }
+  .report thead th {
+    font-size: 9pt;
+  }
+  .report h2 {
+    font-size: 13pt;
+  }
+  @page {
+    margin: 2cm;
+    size: A4;
+  }
+}
